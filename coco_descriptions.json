@@ -1,0 +1,466 @@
+{
+  "person": {
+    "use": "human",
+    "purpose": "A living organism."
+  },
+  "bicycle": {
+    "use": "vehicle",
+    "purpose": "A common object used in daily life; USed in travelling."
+  },
+  "car": {
+    "use": "vehicle",
+    "purpose": "A common object used in daily life; Used in travelling."
+  },
+  "motorcycle": {
+    "use": "vehicle",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "airplane": {
+    "use": "vehicle",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "bus": {
+    "use": "vehicle",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "train": {
+    "use": "vehicle",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "truck": {
+    "use": "vehicle",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "boat": {
+    "use": "vehicle",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "traffic light": {
+    "use": "lighting fixture",
+    "purpose": "Used to illuminate an area and improve visibility."
+  },
+  "fire hydrant": {
+    "use": "general object",
+    "purpose": "A common object used in daily life; Used to get rid of fire."
+  },
+  "stop sign": {
+    "use": "general object",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "parking meter": {
+    "use": "general object",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "bench": {
+    "use": "general object",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "bird": {
+    "use": "general object",
+    "purpose": "An animal, commonly seen in natural environments or kept as a pet (varies by species)."
+  },
+  "cat": {
+    "use": "general object",
+    "purpose": "An animal, commonly seen in natural environments or kept as a pet (varies by species)."
+  },
+  "dog": {
+    "use": "general object",
+    "purpose": "An animal, commonly seen in natural environments or kept as a pet (varies by species)."
+  },
+  "horse": {
+    "use": "general object",
+    "purpose": "An animal, commonly seen in natural environments or kept as a pet (varies by species)."
+  },
+  "sheep": {
+    "use": "general object",
+    "purpose": "An animal, commonly seen in natural environments or kept as a pet (varies by species)."
+  },
+  "cow": {
+    "use": "general object",
+    "purpose": "An animal, commonly seen in natural environments or kept as a pet (varies by species)."
+  },
+  "elephant": {
+    "use": "general object",
+    "purpose": "An animal, commonly seen in natural environments or kept as a pet (varies by species)."
+  },
+  "bear": {
+    "use": "general object",
+    "purpose": "An animal, commonly seen in natural environments or kept as a pet (varies by species)."
+  },
+  "zebra": {
+    "use": "general object",
+    "purpose": "An animal, commonly seen in natural environments or kept as a pet (varies by species)."
+  },
+  "giraffe": {
+    "use": "general object",
+    "purpose": "An animal, commonly seen in natural environments or kept as a pet (varies by species)."
+  },
+  "backpack": {
+    "use": "carrying bag",
+    "purpose": "A common object used in daily life; Used to carry objects."
+  },
+  "umbrella": {
+    "use": "rain/sun protection",
+    "purpose": "A common object used in daily life; Used to cover our selves."
+  },
+  "handbag": {
+    "use": "personal bag",
+    "purpose": "A common object used in daily life;used to carry things."
+  },
+  "tie": {
+    "use": "general object",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "suitcase": {
+    "use": "luggage",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "frisbee": {
+    "use": "throwing toy",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "skis": {
+    "use": "snow gear",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "snowboard": {
+    "use": "snow gear",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "sports ball": {
+    "use": "sports equipment",
+    "purpose": "A common object used in daily life;USed in playing."
+  },
+  "kite": {
+    "use": "outdoor toy",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "baseball bat": {
+    "use": "sports equipment",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "baseball glove": {
+    "use": "sports equipment",
+    "purpose": "A common object used in daily life; Used to catch the ball."
+  },
+  "skateboard": {
+    "use": "personal transport",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "surfboard": {
+    "use": "general object",
+    "purpose": "A common object used in daily life; Used to ride on sea."
+  },
+  "tennis racket": {
+    "use": "general object",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "bottle": {
+    "use": "container",
+    "purpose": "A common object used in daily life; Used for storing liquids."
+  },
+  "wine glass": {
+    "use": "general object",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "cup": {
+    "use": "drinkware",
+    "purpose": "Used during eating, serving, or preparing food."
+  },
+  "fork": {
+    "use": "general object",
+    "purpose": "Used during eating, serving, or preparing food."
+  },
+  "knife": {
+    "use": "general object",
+    "purpose": "Used during eating, serving, or preparing food."
+  },
+  "spoon": {
+    "use": "general object",
+    "purpose": "Used during eating, serving, or preparing food."
+  },
+  "bowl": {
+    "use": "general object",
+    "purpose": "Used during eating, serving, or preparing food."
+  },
+  "banana": {
+    "use": "food item",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "apple": {
+    "use": "food item",
+    "purpose": "A common object used in daily life; Used for regular eating."
+  },
+  "sandwich": {
+    "use": "food item",
+    "purpose": "A common object used in daily life; used for regular eating."
+  },
+  "orange": {
+    "use": "food item",
+    "purpose": "A common object used in daily life;orange in color and humans eat."
+  },
+  "broccoli": {
+    "use": "general object",
+    "purpose": "A common object used in daily life;green in color and humans eat."
+  },
+  "carrot": {
+    "use": "Food item",
+    "purpose": "A common object used in daily life;orange in color and humans eat."
+  },
+  "hot dog": {
+    "use": "food item",
+    "purpose": "A common object used in daily life;orange in color and humans eat."
+  },
+  "pizza": {
+    "use": "food item",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "donut": {
+    "use": "food item",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "cake": {
+    "use": "food item",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "chair": {
+    "use": "seating furniture",
+    "purpose": "Provides seating for people."
+  },
+  "couch": {
+    "use": "seating furniture",
+    "purpose": "Provides seating for people."
+  },
+  "potted plant": {
+    "use": "decorative plant",
+    "purpose": "A common object used in daily life; A plant planted in pot."
+  },
+  "bed": {
+    "use": "sleeping furniture",
+    "purpose": "A common object used in daily life; Used for sleeping."
+  },
+  "dining table": {
+    "use": "surface furniture",
+    "purpose": "A common object used in daily life;Used for having food together."
+  },
+  "toilet": {
+    "use": "general object",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "tv": {
+    "use": "display device",
+    "purpose": "Used for displaying information or media to a group."
+  },
+  "laptop": {
+    "use": "computing device",
+    "purpose": "Used for computing tasks, internet browsing, and running software."
+  },
+  "mouse": {
+    "use": "computer accessory",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "remote": {
+    "use": "general object",
+    "purpose": "A common object used in daily life;To change the temperature or channel."
+  },
+  "keyboard": {
+    "use": "computer accessory",
+    "purpose": "A common object used in daily life; used for typing."
+  },
+  "cell phone": {
+    "use": "communication device",
+    "purpose": "Used to make calls, send messages, and run mobile applications."
+  },
+  "microwave": {
+    "use": "cooking appliance",
+    "purpose": "Kitchen appliance used for preparing or storing food."
+  },
+  "oven": {
+    "use": "cooking appliance",
+    "purpose": "Kitchen appliance used for preparing or storing food."
+  },
+  "toaster": {
+    "use": "kitchen appliance",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "sink": {
+    "use": "appliance",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "refrigerator": {
+    "use": "cold storage appliance",
+    "purpose": "Used to store food and keep items cold to preserve them."
+  },
+  "book": {
+    "use": "reading material",
+    "purpose": "Contains written content for reading and reference."
+  },
+  "clock": {
+    "use": "timekeeping device",
+    "purpose": "Displays current time to help keep schedules."
+  },
+  "vase": {
+    "use": "general object",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "scissors": {
+    "use": "cutting tool",
+    "purpose": "A common object used in daily life;Used for cutting."
+  },
+  "teddy bear": {
+    "use": "soft toy",
+    "purpose": "An animal, commonly seen in natural environments or kept as a pet (varies by species)."
+  },
+  "hair drier": {
+    "use": "general object",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "toothbrush": {
+    "use": "oral hygiene tool",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "Pencil": {
+    "use": "writing instrument",
+    "purpose": "Used for writing or drawing on paper and other surfaces."
+  },
+  "Eraser": {
+    "use": "stationery tool",
+    "purpose": "Used to correct or ready stationery items for writing/drawing."
+  },
+  "Sharpner": {
+    "use": "stationery tool",
+    "purpose": "Used to correct or ready stationery items for writing/drawing."
+  },
+  "Scale": {
+    "use": "measuring tool",
+    "purpose": "Stationery used for studying or office tasks."
+  },
+  "Door": {
+    "use": "entry/exit barrier",
+    "purpose": "Serves as an entryway, letting people pass between spaces."
+  },
+  "Cabinet door": {
+    "use": "entry/exit barrier",
+    "purpose": "Serves as an entryway, letting people pass between spaces."
+  },
+  "Refrigerator": {
+    "use": "cold storage appliance",
+    "purpose": "Used to store food and keep items cold to preserve them."
+  },
+  "Window": {
+    "use": "opening for light/air",
+    "purpose": "Allows light and air into a building while providing view outside."
+  },
+  "Chair": {
+    "use": "seating furniture",
+    "purpose": "Provides seating for people."
+  },
+  "Table": {
+    "use": "surface furniture",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "Cabinet": {
+    "use": "storage furniture",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "Couch": {
+    "use": "seating furniture",
+    "purpose": "Provides seating for people."
+  },
+  "Opened door": {
+    "use": "writing instrument",
+    "purpose": "Used for writing or drawing on paper and other surfaces."
+  },
+  "Pole": {
+    "use": "furniture or fixture",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "Controller": {
+    "use": "general object",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "Earbuds": {
+    "use": "personal audio device",
+    "purpose": "Used to play audio and allow private listening."
+  },
+  "Headphones": {
+    "use": "communication device",
+    "purpose": "Used to make calls, send messages, and run mobile applications."
+  },
+  "Keyboard": {
+    "use": "computer accessory",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "Laptop": {
+    "use": "computing device",
+    "purpose": "Used for computing tasks, internet browsing, and running software."
+  },
+  "Monitor": {
+    "use": "display device",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "Mouse": {
+    "use": "computer accessory",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "Phone": {
+    "use": "communication device",
+    "purpose": "Used to make calls, send messages, and run mobile applications."
+  },
+  "light": {
+    "use": "lighting fixture",
+    "purpose": "Used to illuminate an area and improve visibility."
+  },
+  "Fan": {
+    "use": "air circulation appliance",
+    "purpose": "Used to circulate air and provide cooling indoors."
+  },
+  "Person": {
+    "use": "human",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "Eye products": {
+    "use": "general object",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "Face products": {
+    "use": "general object",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "Lip products": {
+    "use": "general object",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "Black board": {
+    "use": "writing surface",
+    "purpose": "Used for displaying information or media to a group."
+  },
+  "Projector": {
+    "use": "display device",
+    "purpose": "Used for displaying information or media to a group."
+  },
+  "Pen": {
+    "use": "writing instrument",
+    "purpose": "Used for writing or drawing on paper and other surfaces."
+  },
+  "Switch": {
+    "use": "electrical control",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  },
+  "Pen-pencil": {
+    "use": "writing instrument",
+    "purpose": "Used for writing or drawing on paper and other surfaces."
+  },
+  "Tablet": {
+    "use": "portable computing device",
+    "purpose": "Used for computing tasks, internet browsing, and running software."
+  },
+  "Speaker": {
+    "use": "audio output device",
+    "purpose": "Used to play audio and allow private listening."
+  },
+  "smart watch": {
+    "use": "general object",
+    "purpose": "A common object used in daily life; recognized by its shape and context."
+  }
+}

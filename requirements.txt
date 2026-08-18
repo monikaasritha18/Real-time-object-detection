@@ -1,0 +1,16 @@
+# Core Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+
+# YOLO (Ultralytics + NAS support)
+ultralytics>=8.2.0
+
+# Original YOLO-NAS (Deci AI SuperGradients)
+super-gradients>=3.1.2
+
+# Computer Vision
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Utilities
+matplotlib>=3.7.0
